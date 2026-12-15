@@ -32,6 +32,7 @@ Python, on synthetic data.
 
 Certifications: Professional Scrum Product Owner I, Professional Scrum Master I,
 Lean Six Sigma Green Belt.
+
 Training: Data Scientist with Python (108 h) and Data Analyst with Python (72 h)
 at StackFuel, Databricks Fundamentals.
 
