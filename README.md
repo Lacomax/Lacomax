@@ -1,9 +1,9 @@
 # Xavier Lacoma
 
-**Finance × Data** · Controlling, planning and reporting automation · Munich
+**Finance × Data** · Controlling, planning and reporting automation
 
 Telecommunications engineer turned controller. Since 2012 I have worked on budget,
-forecast and KPI steering for network and IT at Telefónica Germany, since 2020 in
+forecast and KPI steering for network and IT at a telecom operator, since 2020 in
 Technology Controlling. My focus is where finance meets data: planning and
 reporting that a team can trust, rebuild and automate.
 
