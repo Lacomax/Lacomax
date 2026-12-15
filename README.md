@@ -1,6 +1,6 @@
-# Xavier Lacoma
+# Finance × Data
 
-**Finance × Data** · Controlling, planning and reporting automation
+Controlling, planning and reporting automation
 
 Telecommunications engineer turned controller. Since 2012 I have worked on budget,
 forecast and KPI steering for network and IT at a telecom operator, since 2020 in
@@ -35,7 +35,3 @@ Lean Six Sigma Green Belt.
 
 Training: Data Scientist with Python (108 h) and Data Analyst with Python (72 h)
 at StackFuel, Databricks Fundamentals.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/xavierlacoma)
